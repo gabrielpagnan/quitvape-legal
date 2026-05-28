@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuitVape — Documentos legais</title>
+    <style>
+        :root {
+            --primary: #111827;
+            --accent: #2563eb;
+            --bg: #f9fafb;
+            --card-bg: #ffffff;
+            --text-muted: #4b5563;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6; color: var(--primary); background-color: var(--bg);
+            padding: 2rem 1rem; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        }
+        .container {
+            max-width: 520px; width: 100%; background-color: var(--card-bg);
+            padding: 3rem; border-radius: 12px; text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            border: 1px solid var(--border);
+        }
+        .logo { font-size: 2rem; font-weight: 800; letter-spacing: -0.05em; margin-bottom: 0.5rem; }
+        p { color: var(--text-muted); margin-bottom: 2rem; }
+        .links { display: flex; flex-direction: column; gap: 1rem; }
+        a.btn {
+            display: block; padding: 0.9rem 1rem; border: 1px solid var(--border);
+            border-radius: 10px; color: var(--accent); text-decoration: none; font-weight: 600;
+            transition: background-color 0.15s ease;
+        }
+        a.btn:hover { background-color: var(--bg); }
+        footer { margin-top: 2rem; font-size: 0.8rem; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">QuitVape</div>
+        <p>Documentos legais do aplicativo.</p>
+        <div class="links">
+            <a class="btn" href="./privacidade/">Política de Privacidade</a>
+            <a class="btn" href="./termos/">Termos de Uso</a>
+        </div>
+        <footer>&copy; 2026 QuitVape. Todos os direitos reservados.</footer>
+    </div>
+</body>
+</html>

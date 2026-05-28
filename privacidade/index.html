@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=device-width, initial-scale=1.0">
+    <title>Política de Privacidade — QuitVape</title>
+    <style>
+        :root {
+            --primary: #111827;
+            --primary-light: #374151;
+            --accent: #2563eb;
+            --bg: #f9fafb;
+            --card-bg: #ffffff;
+            --text: #1f2937;
+            --text-muted: #4b5563;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.05em;
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .date {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: var(--text-muted);
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            margin-top: 3rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1.5rem;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">QuitVape</div>
+            <h1>Política de Privacidade</h1>
+            <p class="date">Última atualização: 27 de maio de 2026</p>
+        </header>
+
+        <section>
+            <p>A sua privacidade é de extrema importância para nós. Esta Política de Privacidade descreve como o aplicativo <strong>QuitVape</strong> coleta, usa e protege as suas informações quando você utiliza o nosso serviço.</p>
+
+            <h2>1. Informações que Coletamos</h2>
+            <p>Para fornecer uma experiência personalizada de apoio e gamificação na cessação do uso de cigarros eletrônicos, coletamos apenas os dados estritamente necessários para o funcionamento das funcionalidades do aplicativo:</p>
+            <ul>
+                <li><strong>Informações de Cadastro e Autenticação:</strong> Quando você cria uma conta através do login padrão ou do "Sign In with Apple", coletamos seu endereço de e-mail e um ID de usuário exclusivo gerado pelo sistema.</li>
+                <li><strong>Dados de Registro de Uso (Puffs):</strong> Coletamos e armazenamos as datas, horários e quantidades de tragadas (puffs) que você registra voluntariamente no aplicativo, bem como o seu progresso no plano de redução.</li>
+                <li><strong>Dados de Assinaturas e Compras:</strong> Coletamos o status da sua assinatura (ativa, expirada, cancelada) e IDs de transações da App Store gerados pela Apple e processados via RevenueCat para liberar os recursos Pro.</li>
+                <li><strong>Dados Anônimos:</strong> Caso utilize o aplicativo sem se registrar (modo anônimo), coletamos apenas um identificador temporário gerado localmente em seu dispositivo para armazenar seu progresso inicial.</li>
+            </ul>
+
+            <h2>2. Como Usamos as Informações</h2>
+            <p>As informações coletadas são utilizadas para:</p>
+            <ul>
+                <li>Garantir e manter o funcionamento do seu plano de redução personalizado.</li>
+                <li>Sincronizar seu progresso de forma segura em nossos servidores hospedados no Supabase, permitindo que você não perca seus dados ao trocar de dispositivo.</li>
+                <li>Gerenciar e validar o seu acesso à versão Pro com base nas compras efetuadas.</li>
+                <li>Permitir a exclusão completa e definitiva da sua conta e de todos os dados associados a qualquer momento.</li>
+            </ul>
+
+            <h2>3. Compartilhamento de Dados</h2>
+            <p><strong>Nós não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros para fins de marketing ou publicidade.</strong> Seus dados são processados estritamente pelas seguintes infraestruturas de serviço essenciais para o aplicativo:</p>
+            <ul>
+                <li><strong>Supabase:</strong> Armazenamento seguro de banco de dados e autenticação de usuários.</li>
+                <li><strong>RevenueCat & Apple App Store Connect:</strong> Validação e processamento seguro do status de assinaturas e compras no aplicativo.</li>
+            </ul>
+            <p>Não realizamos nenhum tipo de rastreamento de comportamento do usuário para fins de publicidade direcionada (NSPrivacyTracking é configurado como falso).</p>
+
+            <h2>4. Segurança dos Dados</h2>
+            <p>Seus dados são protegidos por criptografia de ponta a ponta em trânsito (HTTPS/TLS) e criptografia em repouso nos servidores do Supabase. Adotamos as melhores práticas técnicas e administrativas para evitar acessos não autorizados, perdas ou alterações de informações.</p>
+
+            <h2>5. Direitos do Usuário e Exclusão de Dados</h2>
+            <p>Você é proprietário absoluto de seus dados. De acordo com a Lei Geral de Proteção de Dados (LGPD) no Brasil, você possui os seguintes direitos garantidos dentro do próprio aplicativo:</p>
+            <ul>
+                <li><strong>Acesso e Retificação:</strong> Visualizar suas configurações e informações de perfil diretamente nas abas do aplicativo.</li>
+                <li><strong>Exclusão de Dados (Direito ao Esquecimento):</strong> Você pode apagar completamente sua conta e excluir todos os dados de uso relacionados a tragadas e planos de redução de forma permanente e imediata acessando a tela de Perfil (Profile) dentro do aplicativo e clicando em <strong>"Excluir conta"</strong>. Isso executará uma remoção definitiva em nossos bancos de dados secundários e primários.</li>
+            </ul>
+
+            <h2>6. Alterações nesta Política de Privacidade</h2>
+            <p>Podemos atualizar nossa Política de Privacidade de tempos em tempos. Qualquer alteração importante será notificada diretamente no aplicativo ou através desta página. Recomendamos revisar esta página periodicamente para se manter informado sobre como protegemos suas informações.</p>
+
+            <h2>7. Contato e Suporte</h2>
+            <p>Se você tiver alguma dúvida, preocupação ou solicitação sobre esta Política de Privacidade ou sobre o tratamento de seus dados pessoais, entre em contato conosco pelo e-mail:</p>
+            <p>📩 <a href="mailto:p.a.b.c2804@gmail.com">p.a.b.c2804@gmail.com</a></p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 QuitVape. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
